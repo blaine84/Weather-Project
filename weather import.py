@@ -4,7 +4,7 @@ from datetime import datetime
 import requests
 
 response = requests.get(
-    'https://api.openweathermap.org/data/2.5/weather?q=Denver&appid=5bd51a04888208a4cdc431672508e02d'
+    'https://api.openweathermap.org/data/2.5/weather?q=Denver&appid={os.gentenv("WEATHER_API_KEY")}'
 )
 data = response.json()
 
