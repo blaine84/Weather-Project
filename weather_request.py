@@ -54,15 +54,6 @@ for city in cities:
         sunset = datetime.fromtimestamp(data['sys']['sunset'], tz=timezone.utc)
         timezone_offset = data['timezone']
 
-
-        # print(f"City: {city}")
-        # print(f"Time: {observation_time}")
-        # print(f"Temperature: {temperature}°C")
-        # print(f"Humidity: {humidity}%")
-        # print(f"Wind Speed: {wind_speed} m/s")
-        # print(f"Conditions: {conditions}")
-
-
         cur.execute("""
                     INSERT INTO public.weather_observations(
                     city,
